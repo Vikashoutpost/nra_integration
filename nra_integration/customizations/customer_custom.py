@@ -33,7 +33,7 @@ def create_custom_fields():
 
 def delete_custom_fields():
     custom_fields_to_delete = {
-        "Company": ["digitax_company_id", "digitax_line_of_business_id", "digitax_sync_status"]
+        "Customer": ["digitax_customer_id", "digitax_sync_status"]
     }
 
     for doctype, fields in custom_fields_to_delete.items():
