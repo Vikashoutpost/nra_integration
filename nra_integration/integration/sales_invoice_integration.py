@@ -1,6 +1,5 @@
 import frappe
 import requests
-import qrcode
 import os
 
 
@@ -214,6 +213,9 @@ def sync_sales_invoice_to_digitax(doc, method=None):
         return {"status": "failed", "message": f"An error occurred: {str(e)}"}
 
 def generate_qr_base64(text,doc):
+    # Imported here so a missing qrcode package only breaks QR generation, not invoice submit.
+    import qrcode
+
     # Create QR image
     img = qrcode.make(text)
     # Define public files path

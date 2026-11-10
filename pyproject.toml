@@ -11,7 +11,9 @@ dependencies = [
     "xlsxwriter",
     "gspread",
     "geopy",
-    "pandas"
+    "pandas",
+    "qrcode",
+    "requests"
 ]
 
 [build-system]
